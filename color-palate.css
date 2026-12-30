@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+.color-palette-container {
+    height: 100vh;
+    background-color: #ffffff;
+    background-size: cover;
+}
+
+.color-name {
+    font-family: Roboto;
+    color: #ffffff;
+}
+
+.color-code {
+    font-family: Roboto;
+    color: #ffffff;
+}
+
+.box {
+    height: 140px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 4px;
+}
+
+
+.main-heading {
+    font-family: Roboto;
+    color: black;
+    font-size: 50px;
+}
+
+.boxes-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.Red-box {
+    background-color: #f87171;
+}
+
+.orage {
+    background-color: #fb923c;
+}
+
+.amber {
+    background-color: #fbbf24;
+}
+
+.yellow {
+    background-color: #facc15;
+}
+
+.lime {
+    background-color: #a3e635;
+}
+
+.green {
+    background-color: #4ade80;
+}
+
+.green {
+    background-color: #34d399;
+}
+
+.Emeraid {
+    background-color: #22d3ee;
+}
+
+.cyan {
+    background-color: #22d3ee;
+}
+
+.light-blue {
+    background-color: #f472b6;
+}
+
+.blue {
+    background-color: #f472b6;
+}
+
+.indigo {
+    background-color: #fb7185;
+}
+
+.purple {
+    background-color: #f472b6;
+}
+
+.funchsla {
+    background-color: #fb7185;
+}
+
+.pink {
+    background-color: #f472b6;
+}
+
+.Rose {
+    background-color: #fb7185;
+}
